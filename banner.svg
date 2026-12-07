@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Sarah Khaled — AI Graduate</title>
+  <desc id="d">Profile banner with a neural network motif in navy, purple, lavender and beige.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F1B3D"/>
+      <stop offset="0.62" stop-color="#1D2A5E"/>
+      <stop offset="1" stop-color="#5F4E8F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9BEF0"/>
+      <stop offset="1" stop-color="#F2E8DC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C9BEF0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#C9BEF0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="960" cy="160" r="230" fill="url(#glow)"/>
+
+  <!-- Neural network motif -->
+  <g stroke="#C9BEF0" stroke-opacity="0.28" stroke-width="1.4" fill="none">
+    <path d="M800 90L905 60M800 90L905 130M800 90L905 200M800 90L905 270
+             M800 170L905 60M800 170L905 130M800 170L905 200M800 170L905 270
+             M800 250L905 60M800 250L905 130M800 250L905 200M800 250L905 270"/>
+    <path d="M905 60L1010 90M905 60L1010 170M905 60L1010 250
+             M905 130L1010 90M905 130L1010 170M905 130L1010 250
+             M905 200L1010 90M905 200L1010 170M905 200L1010 250
+             M905 270L1010 90M905 270L1010 170M905 270L1010 250"/>
+    <path d="M1010 90L1105 130M1010 90L1105 210
+             M1010 170L1105 130M1010 170L1105 210
+             M1010 250L1105 130M1010 250L1105 210"/>
+  </g>
+  <g fill="#F2E8DC">
+    <circle cx="800" cy="90" r="9"/><circle cx="800" cy="170" r="9"/><circle cx="800" cy="250" r="9"/>
+  </g>
+  <g fill="#C9BEF0">
+    <circle cx="905" cy="60" r="9"/><circle cx="905" cy="130" r="9"/><circle cx="905" cy="200" r="9"/><circle cx="905" cy="270" r="9"/>
+    <circle cx="1010" cy="90" r="9"/><circle cx="1010" cy="170" r="9"/><circle cx="1010" cy="250" r="9"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="1105" cy="130" r="11"/><circle cx="1105" cy="210" r="11"/>
+  </g>
+
+  <!-- Text -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="70" y="88" font-size="15" letter-spacing="3" fill="#C9BEF0">UNIVERSITY OF BISHA  ·  CLASS OF 2026</text>
+    <rect x="70" y="104" width="96" height="4" rx="2" fill="url(#accent)"/>
+    <text x="68" y="172" font-size="68" font-weight="700" fill="#FFFFFF">Sarah Khaled</text>
+    <text x="70" y="218" font-size="26" fill="#F2E8DC">AI Graduate  ·  Aspiring AI Engineer</text>
+    <text x="70" y="262" font-size="19" fill="#C9BEF0">Machine Learning  ·  Deep Learning  ·  Computer Vision</text>
+  </g>
+</svg>

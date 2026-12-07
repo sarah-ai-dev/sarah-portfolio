@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarah Khaled — AI Graduate</title>
+  <meta name="description" content="Portfolio of Sarah Khaled, an AI graduate from the University of Bisha — machine learning, deep learning and computer vision projects.">
+  <meta name="theme-color" content="#0F1B3D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sarah Khaled — AI Graduate">
+  <meta property="og:description" content="AI graduate from the University of Bisha. Machine learning, deep learning and computer vision projects.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Applies saved/system theme and language before first paint (no flash). -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.className += ' js';
+      try {
+        var theme = localStorage.getItem('theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        d.setAttribute('data-theme', theme);
+        var lang = localStorage.getItem('lang');
+        if (lang !== 'en' && lang !== 'ar') {
+          lang = (navigator.language || 'en').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en';
+        }
+        d.setAttribute('lang', lang);
+        d.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Sarah Khaled">
+        <span class="brand-mark">SK</span>
+        <span class="brand-name" id="brand-name">Sarah Khaled</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" data-i18n-aria="aria_main">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#education" data-i18n="nav_education">Education</a>
+        <a href="#certifications" data-i18n="nav_certs">Certifications</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn lang-btn" id="lang-toggle" type="button" data-i18n-aria="aria_lang"><span id="lang-label">عربي</span></button>
+        <button class="icon-btn" id="theme-toggle" type="button" data-i18n-aria="aria_theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-i18n-aria="aria_menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" data-i18n="hero_eyebrow">Hello, I'm</p>
+          <h1 class="hero-name reveal" id="hero-name">Sarah Khaled</h1>
+          <p class="hero-title reveal" id="hero-title"></p>
+          <p class="hero-tagline reveal" id="hero-tagline"></p>
+          <div class="hero-cta reveal">
+            <a class="btn btn-primary" href="#projects" data-i18n="cta_projects">View projects</a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="cta_contact">Get in touch</a>
+            <a class="btn btn-ghost" id="cv-btn" href="#" download hidden data-i18n="cta_cv">Download CV</a>
+          </div>
+          <ul class="hero-stats reveal" id="hero-stats"></ul>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <svg class="net" viewBox="0 0 420 420" role="presentation">
+            <defs>
+              <radialGradient id="netGlow" cx="0.5" cy="0.5" r="0.5">
+                <stop offset="0" stop-color="var(--accent)" stop-opacity="0.35"/>
+                <stop offset="1" stop-color="var(--accent)" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <circle cx="210" cy="210" r="200" fill="url(#netGlow)"/>
+            <g class="net-lines">
+              <path d="M60 110L170 70M60 110L170 160M60 110L170 260M60 110L170 350
+                       M60 210L170 70M60 210L170 160M60 210L170 260M60 210L170 350
+                       M60 310L170 70M60 310L170 160M60 310L170 260M60 310L170 350"/>
+              <path d="M170 70L280 110M170 70L280 210M170 70L280 310
+                       M170 160L280 110M170 160L280 210M170 160L280 310
+                       M170 260L280 110M170 260L280 210M170 260L280 310
+                       M170 350L280 110M170 350L280 210M170 350L280 310"/>
+              <path d="M280 110L370 160M280 110L370 260
+                       M280 210L370 160M280 210L370 260
+                       M280 310L370 160M280 310L370 260"/>
+            </g>
+            <g class="net-nodes">
+              <circle class="n n-a" style="--d:0s"   cx="60"  cy="110" r="13"/>
+              <circle class="n n-a" style="--d:.5s"  cx="60"  cy="210" r="13"/>
+              <circle class="n n-a" style="--d:1s"   cx="60"  cy="310" r="13"/>
+              <circle class="n n-b" style="--d:.2s"  cx="170" cy="70"  r="13"/>
+              <circle class="n n-b" style="--d:.7s"  cx="170" cy="160" r="13"/>
+              <circle class="n n-b" style="--d:1.2s" cx="170" cy="260" r="13"/>
+              <circle class="n n-b" style="--d:1.7s" cx="170" cy="350" r="13"/>
+              <circle class="n n-b" style="--d:.9s"  cx="280" cy="110" r="13"/>
+              <circle class="n n-b" style="--d:1.4s" cx="280" cy="210" r="13"/>
+              <circle class="n n-b" style="--d:1.9s" cx="280" cy="310" r="13"/>
+              <circle class="n n-c" style="--d:.4s"  cx="370" cy="160" r="16"/>
+              <circle class="n n-c" style="--d:1.1s" cx="370" cy="260" r="16"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 data-i18n="about_title">About Me</h2>
+          <p data-i18n="about_sub"></p>
+        </header>
+        <div class="about-grid" id="about-content"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 data-i18n="skills_title">Skills</h2>
+          <p data-i18n="skills_sub"></p>
+        </header>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 data-i18n="projects_title">Projects</h2>
+          <p data-i18n="projects_sub"></p>
+        </header>
+        <div class="filters reveal" id="project-filters" role="group"></div>
+        <div class="project-grid" id="project-grid"></div>
+
+        <header class="section-head section-head-sub reveal" id="creative">
+          <h3 data-i18n="creative_title">Creative Educational Products</h3>
+          <p data-i18n="creative_sub"></p>
+        </header>
+        <div class="project-grid" id="creative-grid"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 data-i18n="education_title">Education &amp; Training</h2>
+          <p data-i18n="education_sub"></p>
+        </header>
+        <div class="edu-grid" id="education-content"></div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 data-i18n="certs_title">Certifications</h2>
+          <p data-i18n="certs_sub"></p>
+        </header>
+        <div id="cert-groups"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 data-i18n="contact_title">Contact</h2>
+          <p data-i18n="contact_sub"></p>
+        </header>
+        <p class="contact-text reveal" data-i18n="contact_text"></p>
+        <div class="contact-grid" id="contact-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><span id="footer-year"></span> · <span data-i18n="footer_text">Designed and built by Sarah Khaled</span></p>
+      <a href="#top" data-i18n="back_top">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <button class="icon-btn modal-close" id="modal-close" type="button" data-i18n-aria="aria_close">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data/portfolio-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
