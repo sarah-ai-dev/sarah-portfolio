@@ -1,1 +1,22 @@
-# sarah-portfolio
+[kidsmooddetection.md](https://github.com/user-attachments/files/35958025/kidsmooddetection.md)
+# sarah-portfolio[secret-vault.md](https://github.com/user-attachments/files/35958026/secret-vault.md)[START_HERE_AR.md](https://github.com/user-attachments/files/35958046/START_HERE_AR.md)
+[FINAL_REVIEW_AR.md](https://github.com/user-attachments/files/35958045/FINAL_REVIEW_AR.md)
+[script.js](https://github.com/user-attachments/files/35958044/script.js)
+[portfolio-data.js](https://github.com/user-attachments/files/35958043/portfolio-data.js)
+[index.html](https://github.com/user-attachments/files/35958042/index.html)
+[README (1).md](https://github.com/user-attachments/files/35958041/README.1.md)
+[Sarah-Khaled-CV.pdf](https://github.com/user-attachments/files/35958040/Sarah-Khaled-CV.pdf)
+<img width="150" height="150" alt="favicon" src="https://github.com/user-attachments/assets/89d6a2f1-dddc-4821-9971-40dbe76aaee5" />
+[README.txt](https://github.com/user-attachments/files/35958039/README.txt)
+[style.css](https://github.com/user-attachments/files/35958038/style.css)
+[set-username.sh](https://github.com/user-attachments/files/35958036/set-username.sh)
+[README.md](https://github.com/user-attachments/files/35958035/README.md)
+<img width="1200" height="320" alt="banner" src="https://github.com/user-attachments/assets/255d55eb-f669-4e92-ab52-9071b5037871" />
+<img width="800" height="12" alt="divider" src="https://github.com/user-attachments/assets/6d70b7b0-fb5c-436b-9cab-aa5693061541" />
+[python-habit-tracker.md](https://github.com/user-attachments/files/35958034/python-habit-tracker.md)
+[spongear.md](https://github.com/user-attachments/files/35958033/spongear.md)
+[fitness-chatbot.md](https://github.com/user-attachments/files/35958032/fitness-chatbot.md)
+[java-calculator.md](https://github.com/user-attachments/files/35958031/java-calculator.md)
+[allergen-safe-recommendation.md](https://github.com/user-attachments/files/35958029/allergen-safe-recommendation.md)
+[souz-digital.md](https://github.com/user-attachments/files/35958028/souz-digital.md)
+[titanic-survival-prediction.md](https://github.com/user-attachments/files/35958027/titanic-survival-prediction.md)
